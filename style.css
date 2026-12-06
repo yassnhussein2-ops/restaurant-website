@@ -1,1 +1,322 @@
+/* ===== إعدادات عامة ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #101010;
+    color: #fff;
+    line-height: 1.7;
+}
+
+:root {
+    --gold: #d4af37;
+    --dark: #101010;
+    --card: #1b1b1b;
+}
+
+/* ===== الهيدر ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #080808;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span,
+footer span {
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+.header-btn,
+.main-btn {
+    background: var(--gold);
+    color: #111;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ===== الواجهة الرئيسية ===== */
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #bbb;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid var(--gold);
+}
+
+/* ===== العناوين ===== */
+.menu-section,
+.cart-section {
+    padding: 80px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #aaa;
+}
+
+/* ===== كروت الطعام ===== */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: var(--card);
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.food-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    color: var(--gold);
+    font-size: 23px;
+}
+
+.food-info p {
+    color: #aaa;
+    margin: 8px 0 15px;
+}
+
+.food-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.food-bottom span {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.add-btn {
+    background: var(--gold);
+    color: #111;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-btn:hover,
+.checkout-btn:hover {
+    background: #fff;
+}
+
+/* ===== سلة المشتريات ===== */
+.cart-section {
+    background: #171717;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #aaa;
+    padding: 20px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.cart-total span {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--gold);
+    color: #111;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ===== عن المطعم ===== */
+.about-section {
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.about-section h2 {
+    margin: 15px 0;
+    font-size: 32px;
+}
+
+.about-section p {
+    color: #aaa;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* ===== الفوتر ===== */
+footer {
+    text-align: center;
+    background: #080808;
+    padding: 35px;
+    border-top: 1px solid #333;
+}
+
+footer h2 {
+    color: var(--gold);
+    font-size: 30px;
+}
+
+footer p {
+    color: #999;
+    margin-top: 8px;
+}
+
+/* ===== الموبايل ===== */
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header-btn {
+        padding: 8px 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-image img {
+        height: 270px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+}
