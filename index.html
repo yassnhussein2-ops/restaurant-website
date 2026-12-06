@@ -3,32 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مطعم الذوق الأصيل</title>
+    <meta name="description" content="مطعم L'OR - أشهى الأكلات بأفضل جودة">
+    <title>L'OR Restaurant | الذوق الأصيل</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>الذوق الأصيل</h1>
-        <nav>
+    <header class="header">
+        <a href="#home" class="logo">L'OR<span>.</span></a>
+
+        <nav class="navbar">
             <a href="#home">الرئيسية</a>
             <a href="#menu">قائمة الطعام</a>
+            <a href="#about">عن المطعم</a>
             <a href="#contact">تواصل معنا</a>
         </nav>
+
+        <a href="#menu" class="header-btn">اطلب الآن</a>
     </header>
 
-    <section id="home">
-        <h2>أهلاً بيك في مطعم الذوق الأصيل</h2>
-        <p>أشهى الأكلات بأفضل جودة وأحلى طعم</p>
-        <a href="#menu">شاهد قائمة الطعام</a>
-    </section>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="subtitle">مرحباً بك في L'OR</span>
+                <h1>الطعم الذي<br>لا يُنسى <span>!</span></h1>
+                <p>
+                    استمتع بأشهى الأطباق المحضرة بعناية
+                    ومكونات مختارة لتجربة لا مثيل لها.
+                </p>
+                <a href="#menu" class="main-btn">اكتشف قائمتنا</a>
+            </div>
 
-    <section id="menu">
-        <h2>قائمة الطعام</h2>
-        <p>قريباً... أشهى الوجبات في انتظارك!</p>
-    </section>
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1000"
+                    alt="وجبة مشوية شهية">
+            </div>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <div class="section-heading">
+                <span class="subtitle">قائمة الطعام</span>
+                <h2>اختار وجبتك المفضلة</h2>
+                <p>أشهى الاختيارات في انتظارك</p>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                         alt="برجر">
+                    <div class="food-info">
+                        <h3>برجر كلاسيك</h3>
+                        <p>برجر لحم مع الجبن والخضروات</p>
+                        <div class="food-bottom">
+                            <span>120 جنيه</span>
+                            <button class="add-btn" data-id="1"
+                                data-name="برجر كلاسيك" data-price="120">
+                                + أضف للسلة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                         alt="بيتزا">
+                    <div class="food-info">
+                        <h3>بيتزا إيطالي</h3>
+                        <p>بيتزا بالجبن والمكونات الطازجة</p>
+                        <div class="food-bottom">
+                            <span>150 جنيه</span>
+                            <button class="add-btn" data-id="2"
+                                data-name="بيتزا إيطالي" data-price="150">
+                                + أضف للسلة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600"
+                         alt="وجبة لحم">
+                    <div class="food-info">
+                        <h3>وجبة مشويات</h3>
+                        <p>تشكيلة مشويات مع الأرز والسلطة</p>
+                        <div class="food-bottom">
+                            <span>220 جنيه</span>
+                            <button class="add-btn" data-id="3"
+                                data-name="وجبة مشويات" data-price="220">
+                                + أضف للسلة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600"
+                         alt="سوشي">
+                    <div class="food-info">
+                        <h3>سوشي رول</h3>
+                        <p>قطع سوشي طازجة بطريقة مميزة</p>
+                        <div class="food-bottom">
+                            <span>180 جنيه</span>
+                            <button class="add-btn" data-id="4"
+                                data-name="سوشي رول" data-price="180">
+                                + أضف للسلة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="cart-section" id="cart">
+            <div class="section-heading">
+                <span class="subtitle">طلباتك</span>
+                <h2>سلة المشتريات</h2>
+            </div>
+
+            <div id="cart-items">
+                <p class="empty-cart">السلة فارغة حالياً</p>
+            </div>
+
+            <div class="cart-total">
+                <h3>الإجمالي:</h3>
+                <span id="total-price">0 جنيه</span>
+            </div>
+
+            <button class="checkout-btn" id="checkout-btn">
+                إتمام الطلب
+            </button>
+        </section>
+
+        <section class="about-section" id="about">
+            <span class="subtitle">قصتنا</span>
+            <h2>الجودة تبدأ من التفاصيل</h2>
+            <p>
+                في L'OR نهتم بتقديم تجربة طعام مميزة،
+                تجمع بين جودة المكونات وروعة المذاق.
+            </p>
+        </section>
+    </main>
 
     <footer id="contact">
+        <h2>L'OR<span>.</span></h2>
+        <p>الذوق الأصيل في كل لقمة</p>
         <p>جميع الحقوق محفوظة © 2026</p>
     </footer>
 
