@@ -167,3 +167,16 @@ function build(node, parent, scope, updaters) {
       el.addEventListener(type, (e) => lookup(scope, path)(e));
     } else {
       const u = () => {
+        const v = fill(a.value, scope);
+        if (a.name === 'value') { if (el.value !== v) el.value = v; }
+        else el.setAttribute(a.name, v);
+      };
+      updaters.push(u); u();
+    }
+  });
+  parent.appendChild(el);
+  node.childNodes.forEach((c) => build(c, el, scope, updaters));
+}
+
+const root = document.getElementById('app');
+document.getElementById('page').content.childNodes.forEach((c) => build(c, root, {}, app.updaters));
