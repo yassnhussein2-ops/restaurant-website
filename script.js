@@ -11,7 +11,7 @@ class DCLogic {
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { cat: 0, sent: false, dateText: '', cart: {}, dName: '', dPhone: '', dAddr: '', dNote: '' };
+    this.state = { cat: 0, cart: {}, dName: '', dPhone: '', dAddr: '', dNote: '' };
   }
   renderVals() {
     const cats = [
@@ -103,13 +103,6 @@ class Component extends DCLogic {
       setPhone: (e) => this.setState({ dPhone: e.target.value }),
       setAddr: (e) => this.setState({ dAddr: e.target.value }),
       setNote: (e) => this.setState({ dNote: e.target.value }),
-      sent: this.state.sent,
-      notSent: !this.state.sent,
-      dateText: this.state.dateText || 'اختار التاريخ',
-      openCal: (e) => { try { e.target.showPicker(); } catch (err) {} },
-      noTyping: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); try { e.target.showPicker(); } catch (err) {} } else if (e.key !== 'Tab') e.preventDefault(); },
-      pickDate: (e) => { const v = e.target.value; if (v) { const [y, m, d] = v.split('-'); this.setState({ dateText: d + '/' + m + '/' + y }); } },
-      send: () => this.setState({ sent: true })
     };
   }
 }
