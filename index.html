@@ -6,90 +6,83 @@
 <title>عشماوي كريب</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Reem+Kufi:wght@600&family=Lalezar&display=swap" rel="stylesheet">
-<style>
-body{margin:0;font-family:'Cairo',system-ui,sans-serif}
-a{color:#B3203F}a:hover{color:#7D1228}
-button{font-family:inherit}
-input.cal::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
-html{scroll-behavior:smooth}
-*{box-sizing:content-box}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div id="app"></div>
 
 <template id="page">
-<div dir="rtl" style="background:#FFFFFF;color:#2B1418;font-family:'Cairo',system-ui,sans-serif;width:100%;overflow-x:clip">
+<div dir="rtl" class="page-1">
 
-<div style="background:#961A33;color:#F4EEE2">
-<div style="max-width:1200px;margin:0 auto;padding:20px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-<div style="font-family:'Reem Kufi','Cairo',sans-serif;font-size:30px;color:#F2B84B">عشماوي كريب</div>
-<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center">
-<a href="#menu" style="color:#F4EEE2;text-decoration:none;padding:12px 4px">القائمة</a>
-<a href="#delivery" style="color:#F4EEE2;text-decoration:none;padding:12px 4px">الديليفري ({{ count }})</a>
-<a href="#visit" style="color:#F4EEE2;text-decoration:none;padding:12px 4px">المواعيد والعنوان</a>
-<a href="#book" style="background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:600;padding:12px 24px;border-radius:8px;min-height:20px">احجز طاولة</a>
+<div class="page-2">
+<div class="page-3">
+<div class="page-4">عشماوي كريب</div>
+<div class="page-5">
+<a href="#menu" class="page-6">القائمة</a>
+<a href="#delivery" class="page-6">الديليفري ({{ count }})</a>
+<a href="#visit" class="page-6">المواعيد والعنوان</a>
+<a href="#book" class="page-7">احجز طاولة</a>
 </div>
-</div>
-</div>
-
-<div style="background:#961A33;color:#F4EEE2">
-<div style="max-width:1200px;margin:0 auto;padding:72px 32px 88px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px">
-<div style="color:#FFD9B0;font-weight:600;font-size:18px">أسوان · كريبات وكريسبي</div>
-<h1 style="margin:0;font-family:'Lalezar','Cairo',sans-serif;font-size:56px;line-height:1.25;font-weight:400;color:#F2B84B">اسم كبير..طعم تقيل</h1>
-<p style="margin:0;font-size:20px;line-height:1.8;color:#F2D9DD;max-width:520px">كريبات الفراخ والكريسبي والفرايد تشكين، محشية موتزريلا وخضار وصوصات، ووجبات عشماوي للمشاركة.</p>
-<div style="display:flex;flex-wrap:wrap;gap:16px">
-<a href="#menu" style="background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:8px;font-size:18px">شوف القائمة</a>
-<a href="#book" style="border:2px solid #F4EEE2;color:#F4EEE2;text-decoration:none;font-weight:600;padding:12px 28px;border-radius:8px;font-size:18px">احجز طاولة</a>
-</div>
-</div>
-<div style="flex:1 1 360px;min-width:0;display:flex;justify-content:center"><img src="logo.jpg" alt="لوجو عشماوي كريب: اسم كبير وطعم تقيل" style="width:100%;max-width:440px;aspect-ratio:1/1;object-fit:cover;border-radius:20px;display:block"></div>
 </div>
 </div>
 
-<div id="menu" style="background:#F7EEDC;position:relative">
-<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none"><defs><pattern id="food" width="220" height="220" patternUnits="userSpaceOnUse"><g fill="none" stroke="#961A33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.07"><g transform="translate(22 20) rotate(-18)"><path d="M0 0h52L26 66z"/><path d="M4 0c4-12 14-6 18-12 6 8 16-2 26 12"/><path d="M10 24l26 10"/></g><g transform="translate(132 40) rotate(22)"><path d="M4 8c26-4 44 14 48 40-26 0-48-14-48-40z"/><path d="M4 8L-6-2"/></g><g transform="translate(38 140) rotate(-30)"><circle cx="26" cy="20" r="20"/><path d="M12 34L-2 48"/><circle cx="-6" cy="46" r="5"/><circle cx="0" cy="53" r="5"/></g><g transform="translate(138 138) rotate(12)"><path d="M0 18h46l-6 40H6z"/><path d="M9 18L6 0M19 18V-4M29 18l3-20M38 18l8-14"/></g></g></pattern></defs><rect width="100%" height="100%" fill="url(#food)"></rect></svg>
-<div style="position:relative;max-width:1200px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:32px">
-<div style="display:flex;flex-direction:column;gap:8px">
-<h2 style="margin:0;font-size:40px;font-weight:800">قائمة الطعام</h2>
-<p style="margin:0;color:#4A554F;font-size:17px">الأسعار بالجنيه المصري. في الساندوتشات السعر تحت كل حجم (S / D / T).</p>
+<div class="page-2">
+<div class="page-8">
+<div class="page-9">
+<div class="page-10">أسوان · كريبات وكريسبي</div>
+<h1 class="page-11">اسم كبير..طعم تقيل</h1>
+<p class="page-12">كريبات الفراخ والكريسبي والفرايد تشكين، محشية موتزريلا وخضار وصوصات، ووجبات عشماوي للمشاركة.</p>
+<div class="page-13">
+<a href="#menu" class="page-14">شوف القائمة</a>
+<a href="#book" class="page-15">احجز طاولة</a>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:12px">
+</div>
+<div class="page-16"><img src="logo.jpg" alt="لوجو عشماوي كريب: اسم كبير وطعم تقيل" class="page-17"></div>
+</div>
+</div>
+
+<div id="menu" class="menu-1">
+<svg aria-hidden="true" width="100%" height="100%" class="menu-2"><defs><pattern id="food" width="220" height="220" patternUnits="userSpaceOnUse"><g fill="none" stroke="#961A33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.07"><g transform="translate(22 20) rotate(-18)"><path d="M0 0h52L26 66z"/><path d="M4 0c4-12 14-6 18-12 6 8 16-2 26 12"/><path d="M10 24l26 10"/></g><g transform="translate(132 40) rotate(22)"><path d="M4 8c26-4 44 14 48 40-26 0-48-14-48-40z"/><path d="M4 8L-6-2"/></g><g transform="translate(38 140) rotate(-30)"><circle cx="26" cy="20" r="20"/><path d="M12 34L-2 48"/><circle cx="-6" cy="46" r="5"/><circle cx="0" cy="53" r="5"/></g><g transform="translate(138 138) rotate(12)"><path d="M0 18h46l-6 40H6z"/><path d="M9 18L6 0M19 18V-4M29 18l3-20M38 18l8-14"/></g></g></pattern></defs><rect width="100%" height="100%" fill="url(#food)"></rect></svg>
+<div class="menu-3">
+<div class="menu-4">
+<h2 class="menu-5">قائمة الطعام</h2>
+<p class="menu-6">الأسعار بالجنيه المصري. في الساندوتشات السعر تحت كل حجم (S / D / T).</p>
+</div>
+<div class="menu-7">
 <sc-for list="{{tabs}}" as="t">
-<button onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+<button onClick="{{ t.pick }}" class="tab" data-s="{{ t.style }}">{{ t.label }}</button>
 </sc-for>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
+<div class="menu-8">
 <sc-for list="{{items}}" as="it">
-<div style="border-bottom:2px solid rgba(150,26,51,0.25);padding:12px 0 24px;display:flex;flex-direction:column;gap:10px">
-<div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start">
-<div style="display:flex;flex-direction:column;gap:2px">
-<div style="font-size:22px;font-weight:800;line-height:1.4">{{ it.name }}</div>
-<div style="color:#4A554F;font-size:15px;direction:ltr;text-align:right">{{ it.en }}</div>
+<div class="menu-9">
+<div class="menu-10">
+<div class="menu-11">
+<div class="menu-12">{{ it.name }}</div>
+<div class="menu-13">{{ it.en }}</div>
 </div>
 <sc-if value="{{ it.noSizes }}">
-<div style="background:#961A33;color:#F2B84B;font-weight:800;font-size:20px;padding:6px 14px;border-radius:8px;white-space:nowrap">{{ it.priceText }}</div>
+<div class="menu-14">{{ it.priceText }}</div>
 </sc-if>
 <sc-if value="{{ it.hasSizes }}">
-<div dir="ltr" style="display:flex;gap:6px">
+<div dir="ltr" class="menu-15">
 <sc-for list="{{ it.sizes }}" as="z">
-<button type="button" onClick="{{ z.add }}" aria-label="{{ z.label }}" style="background:#961A33;border:0;cursor:pointer;border-radius:8px;min-width:56px;padding:6px 8px;display:flex;flex-direction:column;align-items:center;gap:2px">
-<span style="color:#F4EEE2;font-weight:800;font-size:16px">{{ z.k }} +</span>
-<span style="color:#F2B84B;font-weight:800;font-size:18px">{{ z.v }}</span>
+<button type="button" onClick="{{ z.add }}" aria-label="{{ z.label }}" class="menu-16">
+<span class="menu-17">{{ z.k }} +</span>
+<span class="menu-18">{{ z.v }}</span>
 </button>
 </sc-for>
 </div>
 </sc-if>
 </div>
 <sc-if value="{{ it.isNew }}">
-<div style="align-self:flex-start;background:#B3203F;color:#FFFFFF;font-weight:600;font-size:14px;padding:2px 12px;border-radius:999px">جديد</div>
+<div class="menu-19">جديد</div>
 </sc-if>
 <sc-if value="{{ it.desc }}">
-<div style="color:#33403A;font-size:16px;line-height:1.8">{{ it.desc }}</div>
+<div class="menu-20">{{ it.desc }}</div>
 </sc-if>
 <sc-if value="{{ it.noSizes }}">
-<button type="button" onClick="{{ it.add }}" style="margin-top:auto;align-self:stretch;background:#F2B84B;color:#2B1418;border:0;border-radius:8px;min-height:44px;font-size:16px;font-weight:800;cursor:pointer">أضف للسلة +</button>
+<button type="button" onClick="{{ it.add }}" class="menu-21">أضف للسلة +</button>
 </sc-if>
 </div>
 </sc-for>
@@ -97,98 +90,98 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<div id="delivery" style="background:#F6E3E6;position:relative">
-<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none"><defs><pattern id="ride" width="260" height="200" patternUnits="userSpaceOnUse"><g fill="none" stroke="#961A33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.08"><g transform="translate(24 30)"><circle cx="14" cy="48" r="11"></circle><circle cx="76" cy="48" r="11"></circle><path d="M25 48h38l8-30M63 48c-2-18-18-22-30-14H8c2-8 10-12 22-8M64 10h12"></path><path d="M2 4h26v22H2z"></path></g><g transform="translate(160 118) rotate(12)"><path d="M6 14h40l4 46H2z"></path><path d="M16 20v-8a10 10 0 0 1 20 0v8"></path></g><g transform="translate(184 26)"><path d="M18 44C6 30 2 24 2 17a16 16 0 0 1 32 0c0 7-4 13-16 27z"></path><circle cx="18" cy="17" r="6"></circle></g><path d="M36 150h42M24 164h34M46 178h26"></path></g></pattern></defs><rect width="100%" height="100%" fill="url(#ride)"></rect></svg>
-<div style="position:relative;max-width:1200px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px">
-<div style="display:flex;flex-direction:column;gap:8px">
-<h2 style="margin:0;font-size:40px;font-weight:800">قسم الديليفري</h2>
-<p style="margin:0;color:#4A554F;font-size:17px">اختار من القائمة، راجع سلتك، وابعت الطلب على الواتساب. كل يوم من 4 م إلى 3 ص.</p>
+<div id="delivery" class="delivery-1">
+<svg aria-hidden="true" width="100%" height="100%" class="menu-2"><defs><pattern id="ride" width="260" height="200" patternUnits="userSpaceOnUse"><g fill="none" stroke="#961A33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.08"><g transform="translate(24 30)"><circle cx="14" cy="48" r="11"></circle><circle cx="76" cy="48" r="11"></circle><path d="M25 48h38l8-30M63 48c-2-18-18-22-30-14H8c2-8 10-12 22-8M64 10h12"></path><path d="M2 4h26v22H2z"></path></g><g transform="translate(160 118) rotate(12)"><path d="M6 14h40l4 46H2z"></path><path d="M16 20v-8a10 10 0 0 1 20 0v8"></path></g><g transform="translate(184 26)"><path d="M18 44C6 30 2 24 2 17a16 16 0 0 1 32 0c0 7-4 13-16 27z"></path><circle cx="18" cy="17" r="6"></circle></g><path d="M36 150h42M24 164h34M46 178h26"></path></g></pattern></defs><rect width="100%" height="100%" fill="url(#ride)"></rect></svg>
+<div class="delivery-2">
+<div class="menu-4">
+<h2 class="menu-5">قسم الديليفري</h2>
+<p class="menu-6">اختار من القائمة، راجع سلتك، وابعت الطلب على الواتساب. كل يوم من 4 م إلى 3 ص.</p>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+<div class="delivery-3">
 
-<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:16px">
-<h3 style="margin:0;font-size:24px;font-weight:800">سلة الطلبات ({{ count }})</h3>
+<div class="delivery-4">
+<h3 class="delivery-5">سلة الطلبات ({{ count }})</h3>
 <sc-if value="{{ empty }}">
-<div style="color:#4A554F">السلة فاضية. <a href="#menu" style="font-weight:600">اختار من القائمة</a></div>
+<div class="delivery-6">السلة فاضية. <a href="#menu" class="delivery-7">اختار من القائمة</a></div>
 </sc-if>
 <sc-for list="{{ lines }}" as="l">
-<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid #E3DCCB;padding-bottom:12px">
-<div style="flex:1 1 160px;min-width:0"><div style="font-weight:800">{{ l.title }}</div><div style="color:#4A554F;font-size:15px">{{ l.sum }} جنيه</div></div>
-<div style="display:flex;gap:10px;align-items:center">
-<button type="button" onClick="{{ l.inc }}" aria-label="زود واحد" style="width:44px;height:44px;border-radius:8px;border:1px solid #961A33;background:#FFFFFF;color:#961A33;font-size:22px;font-weight:800;cursor:pointer">+</button>
-<span style="min-width:24px;text-align:center;font-weight:800">{{ l.qty }}</span>
-<button type="button" onClick="{{ l.dec }}" aria-label="قلل واحد" style="width:44px;height:44px;border-radius:8px;border:1px solid #961A33;background:#FFFFFF;color:#961A33;font-size:22px;font-weight:800;cursor:pointer">−</button>
+<div class="delivery-8">
+<div class="delivery-9"><div class="delivery-10">{{ l.title }}</div><div class="delivery-11">{{ l.sum }} جنيه</div></div>
+<div class="delivery-12">
+<button type="button" onClick="{{ l.inc }}" aria-label="زود واحد" class="delivery-13">+</button>
+<span class="delivery-14">{{ l.qty }}</span>
+<button type="button" onClick="{{ l.dec }}" aria-label="قلل واحد" class="delivery-13">−</button>
 </div>
 </div>
 </sc-for>
-<div style="display:flex;justify-content:space-between;font-size:22px;font-weight:800"><span>الإجمالي</span><span>{{ total }} جنيه</span></div>
-<div style="color:#4A554F;font-size:15px">سعر التوصيل حسب المنطقة، وبنأكده معاك قبل ما الطلب يتحرك.</div>
+<div class="delivery-15"><span>الإجمالي</span><span>{{ total }} جنيه</span></div>
+<div class="delivery-11">سعر التوصيل حسب المنطقة، وبنأكده معاك قبل ما الطلب يتحرك.</div>
 </div>
 
-<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:16px">
-<div style="display:flex;flex-direction:column;gap:6px"><label for="dn" style="font-weight:600">الاسم</label><input id="dn" type="text" placeholder="اسمك" value="{{ dName }}" onChange="{{ setName }}" style="padding:14px;border-radius:8px;border:1px solid #C9BFA6;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="dp" style="font-weight:600">رقم الموبايل</label><input id="dp" type="tel" placeholder="01xxxxxxxxx" value="{{ dPhone }}" onChange="{{ setPhone }}" style="padding:14px;border-radius:8px;border:1px solid #C9BFA6;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="da" style="font-weight:600">المنطقة والعنوان بالتفصيل</label><input id="da" type="text" placeholder="المنطقة، الشارع، العمارة، الدور" value="{{ dAddr }}" onChange="{{ setAddr }}" style="padding:14px;border-radius:8px;border:1px solid #C9BFA6;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="dm" style="font-weight:600">ملاحظات (اختياري)</label><input id="dm" type="text" placeholder="مثلاً: من غير مايونيز" value="{{ dNote }}" onChange="{{ setNote }}" style="padding:14px;border-radius:8px;border:1px solid #C9BFA6;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418"></div>
+<div class="delivery-16">
+<div class="delivery-17"><label for="dn" class="delivery-7">الاسم</label><input id="dn" type="text" placeholder="اسمك" value="{{ dName }}" onChange="{{ setName }}" class="delivery-18"></div>
+<div class="delivery-17"><label for="dp" class="delivery-7">رقم الموبايل</label><input id="dp" type="tel" placeholder="01xxxxxxxxx" value="{{ dPhone }}" onChange="{{ setPhone }}" class="delivery-18"></div>
+<div class="delivery-17"><label for="da" class="delivery-7">المنطقة والعنوان بالتفصيل</label><input id="da" type="text" placeholder="المنطقة، الشارع، العمارة، الدور" value="{{ dAddr }}" onChange="{{ setAddr }}" class="delivery-18"></div>
+<div class="delivery-17"><label for="dm" class="delivery-7">ملاحظات (اختياري)</label><input id="dm" type="text" placeholder="مثلاً: من غير مايونيز" value="{{ dNote }}" onChange="{{ setNote }}" class="delivery-18"></div>
 <sc-if value="{{ ready }}">
-<a href="{{ waLink }}" target="_blank" rel="noopener" style="background:#12633A;color:#FFFFFF;text-decoration:none;text-align:center;font-weight:800;font-size:18px;padding:16px;border-radius:8px">ابعت الطلب على الواتساب</a>
+<a href="{{ waLink }}" target="_blank" rel="noopener" class="delivery-19">ابعت الطلب على الواتساب</a>
 </sc-if>
 <sc-if value="{{ notReady }}">
-<div style="padding:8px;text-align:center;color:#2B1418;font-weight:600">ضيف صنف واكتب الاسم والموبايل والعنوان علشان تبعت الطلب.</div>
+<div class="delivery-20">ضيف صنف واكتب الاسم والموبايل والعنوان علشان تبعت الطلب.</div>
 </sc-if>
-<div style="color:#4A554F;text-align:center">أو اطلب بالتليفون: <a href="tel:01105102423" dir="ltr">01105102423</a> · <a href="tel:01151199128" dir="ltr">01151199128</a></div>
+<div class="delivery-21">أو اطلب بالتليفون: <a href="tel:01105102423" dir="ltr">01105102423</a> · <a href="tel:01151199128" dir="ltr">01151199128</a></div>
 </div>
 </div>
 </div>
 </div>
 
-<div id="visit" style="background:#FCEBC4;position:relative">
-<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none"><defs><pattern id="place" width="200" height="180" patternUnits="userSpaceOnUse"><g fill="none" stroke="#961A33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.08"><g transform="translate(24 22)"><circle cx="22" cy="22" r="21"></circle><path d="M22 10v12l9 7"></path></g><g transform="translate(128 30)"><path d="M18 44C6 30 2 24 2 17a16 16 0 0 1 32 0c0 7-4 13-16 27z"></path><circle cx="18" cy="17" r="6"></circle></g><path transform="translate(80 110)" d="M6 2c-6 6-6 14 4 26s20 20 28 14l4-6-12-8-6 5c-5-3-10-8-13-13l5-6-5-14z"></path></g></pattern></defs><rect width="100%" height="100%" fill="url(#place)"></rect></svg>
-<div style="position:relative;max-width:1200px;margin:0 auto;padding:80px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
-<div style="display:flex;flex-direction:column;gap:8px">
-<div style="font-weight:800;font-size:22px">مواعيد العمل</div>
-<div style="color:#33403A;line-height:1.9">كل يوم<br>من 4 م إلى 3 ص</div>
+<div id="visit" class="visit-1">
+<svg aria-hidden="true" width="100%" height="100%" class="menu-2"><defs><pattern id="place" width="200" height="180" patternUnits="userSpaceOnUse"><g fill="none" stroke="#961A33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.08"><g transform="translate(24 22)"><circle cx="22" cy="22" r="21"></circle><path d="M22 10v12l9 7"></path></g><g transform="translate(128 30)"><path d="M18 44C6 30 2 24 2 17a16 16 0 0 1 32 0c0 7-4 13-16 27z"></path><circle cx="18" cy="17" r="6"></circle></g><path transform="translate(80 110)" d="M6 2c-6 6-6 14 4 26s20 20 28 14l4-6-12-8-6 5c-5-3-10-8-13-13l5-6-5-14z"></path></g></pattern></defs><rect width="100%" height="100%" fill="url(#place)"></rect></svg>
+<div class="visit-2">
+<div class="menu-4">
+<div class="visit-3">مواعيد العمل</div>
+<div class="visit-4">كل يوم<br>من 4 م إلى 3 ص</div>
 </div>
-<div style="display:flex;flex-direction:column;gap:8px">
-<div style="font-weight:800;font-size:22px">العنوان</div>
-<div style="color:#33403A;line-height:1.9">أسوان - ش المطار - بجوار مطعم المصري<br>أسوان - شارع سعد زغلول - المحطة - بجوار كشري الصفوة - يمين سيارة فينوس</div>
+<div class="menu-4">
+<div class="visit-3">العنوان</div>
+<div class="visit-4">أسوان - ش المطار - بجوار مطعم المصري<br>أسوان - شارع سعد زغلول - المحطة - بجوار كشري الصفوة - يمين سيارة فينوس</div>
 </div>
-<div style="display:flex;flex-direction:column;gap:8px">
-<div style="font-weight:800;font-size:22px">اتصل بنا</div>
-<div style="color:#33403A;line-height:1.9">للطلبات:<br><span dir="ltr">01105102423</span><br><span dir="ltr">01151199128</span></div>
+<div class="menu-4">
+<div class="visit-3">اتصل بنا</div>
+<div class="visit-4">للطلبات:<br><span dir="ltr">01105102423</span><br><span dir="ltr">01151199128</span></div>
 </div>
 </div>
 </div>
 
-<div id="book" style="background:#961A33;color:#F4EEE2">
-<div style="max-width:760px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:24px">
-<h2 style="margin:0;font-size:40px;font-weight:800">احجز طاولتك</h2>
-<p style="margin:0;color:#F2D9DD;font-size:17px">املا البيانات وهنتواصل معاك للتأكيد.</p>
+<div id="book" class="page-2">
+<div class="book-1">
+<h2 class="menu-5">احجز طاولتك</h2>
+<p class="book-2">املا البيانات وهنتواصل معاك للتأكيد.</p>
 <sc-if value="{{ sent }}">
-<div style="background:#7D1228;border-radius:12px;padding:28px;font-size:20px;color:#F2B84B;font-weight:600">وصلنا طلبك. هنكلمك قريب للتأكيد. (نموذج تجريبي، لا يرسل بيانات فعلية)</div>
+<div class="book-3">وصلنا طلبك. هنكلمك قريب للتأكيد. (نموذج تجريبي، لا يرسل بيانات فعلية)</div>
 </sc-if>
 <sc-if value="{{ notSent }}">
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
-<div style="display:flex;flex-direction:column;gap:6px"><label for="nm" style="font-weight:600">الاسم</label><input id="nm" type="text" style="padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;min-height:20px"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="ph" style="font-weight:600">رقم الموبايل</label><input id="ph" type="tel" style="padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="dt" style="font-weight:600">التاريخ</label><div style="position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;min-height:28px;border-radius:8px;border:1px solid #D9A0AB;background:#FFFFFF;color:#2B1418;font-size:16px"><span>{{ dateText }}</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1418" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><input id="dt" type="date" class="cal" onClick="{{ openCal }}" onKeyDown="{{ noTyping }}" onChange="{{ pickDate }}" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0"></div></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="tm" style="font-weight:600">الوقت</label><div style="display:flex;gap:8px"><select id="tm" aria-label="الساعة" style="padding:14px 10px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418;flex:1;min-width:0"><option value="">الساعة</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option></select><select aria-label="الدقائق" style="padding:14px 10px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418;flex:1;min-width:0"><option value="">الدقيقة</option><option value="00">00</option><option value="05">05</option><option value="10">10</option><option value="15">15</option><option value="20">20</option><option value="25">25</option><option value="30">30</option><option value="35">35</option><option value="40">40</option><option value="45">45</option><option value="50">50</option><option value="55">55</option></select><select aria-label="صباحًا أو مساءً" style="padding:14px 10px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418;flex:1;min-width:0"><option value="pm">م</option><option value="am">ص</option></select></div></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="gs" style="font-weight:600">عدد الأفراد</label><select id="gs" style="padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418"><option value="">اختار العدد</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option></select></div>
+<div class="book-4">
+<div class="delivery-17"><label for="nm" class="delivery-7">الاسم</label><input id="nm" type="text" class="book-5"></div>
+<div class="delivery-17"><label for="ph" class="delivery-7">رقم الموبايل</label><input id="ph" type="tel" class="book-6"></div>
+<div class="delivery-17"><label for="dt" class="delivery-7">التاريخ</label><div class="book-7"><span>{{ dateText }}</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1418" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><input id="dt" type="date" class="cal book-8" onClick="{{ openCal }}" onKeyDown="{{ noTyping }}" onChange="{{ pickDate }}"></div></div>
+<div class="delivery-17"><label for="tm" class="delivery-7">الوقت</label><div class="book-9"><select id="tm" aria-label="الساعة" class="book-10"><option value="">الساعة</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option></select><select aria-label="الدقائق" class="book-10"><option value="">الدقيقة</option><option value="00">00</option><option value="05">05</option><option value="10">10</option><option value="15">15</option><option value="20">20</option><option value="25">25</option><option value="30">30</option><option value="35">35</option><option value="40">40</option><option value="45">45</option><option value="50">50</option><option value="55">55</option></select><select aria-label="صباحًا أو مساءً" class="book-10"><option value="pm">م</option><option value="am">ص</option></select></div></div>
+<div class="delivery-17"><label for="gs" class="delivery-7">عدد الأفراد</label><select id="gs" class="book-11"><option value="">اختار العدد</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option></select></div>
 </div>
-<button onClick="{{ send }}" style="background:#F2B84B;color:#2B1418;border:0;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px;cursor:pointer;align-self:flex-start">أرسل الطلب</button>
+<button onClick="{{ send }}" class="book-12">أرسل الطلب</button>
 </sc-if>
 </div>
 </div>
 
 <sc-if value="{{ hasCart }}">
-<div style="position:sticky;bottom:0;z-index:5;height:0;display:flex;justify-content:center;align-items:flex-end">
-<a href="#delivery" style="background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:800;font-size:18px;padding:14px 28px;border-radius:999px;box-shadow:0 6px 20px rgba(43,20,24,0.3);margin-bottom:12px">السلة: {{ count }} · {{ total }} جنيه</a>
+<div class="bar-1">
+<a href="#delivery" class="bar-2">السلة: {{ count }} · {{ total }} جنيه</a>
 </div>
 </sc-if>
 
-<div style="background:#6E0F23;color:#F0C9D0">
-<div style="max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between">
-<div style="font-family:'Reem Kufi','Cairo',sans-serif;font-size:22px;color:#F2B84B">عشماوي كريب</div>
+<div class="foot-1">
+<div class="foot-2">
+<div class="foot-3">عشماوي كريب</div>
 <div>جميع الحقوق محفوظة 2026</div>
 </div>
 </div>
@@ -196,189 +189,6 @@ html{scroll-behavior:smooth}
 </div>
 </template>
 
-<script>
-// محرك العرض: بيملا القالب بالبيانات ويحدّثه مع كل تغيير
-class DCLogic {
-  constructor(props) { this.props = props; this.updaters = []; }
-  setState(next) {
-    Object.assign(this.state, typeof next === 'function' ? next(this.state) : next);
-    this.render();
-  }
-  render() { this.values = this.renderVals(); this.updaters.forEach((f) => f()); }
-}
-
-class Component extends DCLogic {
-  constructor(props) {
-    super(props);
-    this.state = { cat: 0, sent: false, dateText: '', cart: {}, dName: '', dPhone: '', dAddr: '', dNote: '' };
-  }
-  renderVals() {
-    const cats = [
-      { label: 'كريبات الفرايد تشكين', items: [
-        { name: 'كريسبي فريش', en: 'Crispy fresh', price: 135, desc: 'موتزريلا - قطع كريسبي فريش - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'زنجر حار فريش', en: 'Hot zinger fresh', price: 145, desc: 'موتزريلا - قطع زنجر حار - خضار - كاتشب - كابوتشي - مايونيز' },
-        { name: 'ميكس كريسبي على زنجر فريش', en: 'Fresh crispy & zinger fresh', price: 140, desc: 'موتزريلا - زنجر حار - كريسبي فريش - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'كريسبي بيج تيستي', en: 'Big tasty crispy', price: 140, desc: 'موتزريلا - قطع كريسبي - صوص البيج تيستي - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'كريسبي كونو', en: 'Cone crispy', price: 140, desc: 'موتزريلا - قطع كريسبي فريش - كونو موتزريلا - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'سوبر كرانشي صوص شيدر', en: 'Super Crunchy Cheddar', price: 150, desc: 'موتزريلا - قطع كريسبي فريش - خضار - صوص شيدر - كابوتشي - كاتشب - مايونيز' },
-        { name: 'أباتشي', en: 'Apache CREPE', price: 185, isNew: true, desc: 'موتزريلا - قطع كريسبي فريش - صدور فراخ - برجر بيف - خضار - كابوتشي - صوص شيدر - صوص أمريكان تكساس' },
-        { name: 'رانشيز', en: 'Ranches', price: 160, isNew: true, desc: 'موتزريلا - قطع كريسبي فريش - سلامي - كابوتشي - صوص رانش - كاتشب - مايونيز' } ] },
-      { label: 'كريبات الفراخ', items: [
-        { name: 'كريب عشماوي', en: 'Crepe Ashmawy', price: 145, desc: 'موتزريلا - كريسبي فريش - صدور فراخ - بطاطس - كونو موتزريلا - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'كريب ولعها حار', en: 'Crepe wala3ha', price: 155, desc: 'موتزريلا - زنجر حار - شاورما فراخ - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'ميكس فراخ', en: 'Mix Chicken', price: 130, desc: 'موتزريلا - كريسبي فريش - شاورما فراخ - كاتشب - خضار - كابوتشي - مايونيز' },
-        { name: 'ميكس فاهيتا', en: 'Fahita Mix', price: 130, desc: 'موتزريلا - فاهيتا فراخ - هوت دوج - باربيكيو - كاتشب - خضار - كابوتشي - مايونيز' },
-        { name: 'ميكس جبن وفراخ', en: 'Mix cheese and chicken', price: 145, desc: 'موتزريلا - قطع كريسبي فريش - صوص شيدر - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'شاورما فراخ جريل', en: 'Chicken Shawarma', price: 135, desc: 'موتزريلا - شاورما فراخ - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'فاهيتا فراخ', en: 'Chicken fahita', price: 135, desc: 'موتزريلا - فاهيتا فراخ - خضار - كابوتشي - كاتشب - مايونيز' },
-        { name: 'ميكس لحوم', en: 'Meat Mix', price: 155, desc: 'موتزريلا - هوت دوج - سجق - برجر بيف - خضار - كابوتشي - كاتشب - مايونيز' } ] },
-      { label: 'جبنة كريبات خفيفة', items: [
-        { name: 'ميكس جبن', en: 'Mix cheese', price: 120, desc: 'موتزريلا - رومي - كيري - صوص شيدر - زيتون - كاتشب - مايونيز' },
-        { name: 'بطاطس موتزريلا', en: 'Mozzarella fries', price: 90, desc: 'موتزريلا - بطاطس - خضار - كاتشب - كابوتشي - مايونيز' },
-        { name: 'جبن بطاطس', en: 'Fries cheese', price: 105, desc: 'موتزريلا - صوص شدر - بطاطس - كاتشب - كابوتشي - مايونيز' } ] },
-      { label: 'وجبات عشماوي', items: [
-        { name: 'وجبة 4 قطع', en: 'Meal 4 pieces', price: 150, desc: 'وجبة فراخ 4 قطع' },
-        { name: 'وجبة 6 قطع', en: 'Meal 6 pieces', price: 230, desc: 'وجبة فراخ 6 قطع' },
-        { name: 'وجبة 8 قطع', en: 'Meal 8 pieces', price: 300, desc: 'وجبة فراخ 8 قطع' } ] },
-      { label: 'ساندوتش', items: [
-        { name: 'ساندوتش هامر', en: 'Hammer sandwich', sizes: [{k:'S',v:145},{k:'D',v:200},{k:'T',v:330}], desc: 'قطع الدجاج المقرمش بخلطة عشماوي السرية - جبن شيدر - شرائح بيف مدخن - كابوتشي' },
-        { name: 'ساندوتش بيف برجر', en: 'Beef burger sandwich', sizes: [{k:'S',v:150},{k:'D',v:200},{k:'T',v:370}], desc: 'بيف برجر - شرائح بيف مدخن - كابوتشي - صوص تكساس برجر - صوص شيدر' },
-        { name: 'ساندوتش أربي جي', en: 'RPG sandwich', sizes: [{k:'D',v:220}], desc: 'قطع الدجاج المقرمش بخلطة عشماوي السرية - بيف برجر - شرائح بيف مدخن - كابوتشي - صوص شيدر - صوص تكساس برجر' } ] },
-      { label: 'بيتزا كريب', items: [
-        { name: 'بيتزا كريب ميكس فراخ', en: 'Pizza Crepe Mix Chicken', price: 370 },
-        { name: 'بيتزا كريب كريسبي', en: 'Crispy Crepe Pizza', price: 360 } ] },
-      { label: 'مقبلات', items: [
-        { name: 'باكت بطاطس', en: '', price: 25 },
-        { name: 'باكت كريسبي صوص شيدر', en: '', price: 100 },
-        { name: 'باكت كريسبي صوص بيج تستي', en: '', price: 100 },
-        { name: 'باكت كريسبي صوص رانش', en: '', price: 100 } ] },
-      { label: 'إضافات', items: [
-        { name: 'كونو', en: 'Kono', price: 20 },
-        { name: 'بيج تستي', en: 'Big Tasty', price: 20 },
-        { name: 'بطاطس', en: 'Potatoes', price: 15 },
-        { name: 'صوص رانش', en: 'Ranch sauce', price: 20 },
-        { name: 'صوص شيدر', en: 'Cheddar sauce', price: 20 },
-        { name: 'بيف مدخن', en: 'Smoked beef', price: 15 },
-        { name: 'برجر بيف', en: 'Beef burger', price: 50 },
-        { name: 'هوت دوج', en: 'Hot dog', price: 20 },
-        { name: 'جبنة كيري', en: 'Kiri cheese', price: 15 },
-        { name: 'جبنة رومي', en: 'Roman cheese', price: 15 } ] },
-      { label: 'المشروبات', items: [
-        { name: 'كولا', en: 'Cola', price: 25 },
-        { name: 'مياه', en: 'Water', price: 10 } ] }
-    ];
-    const cur = this.state.cat;
-    const change = (key, item, by) => this.setState((st) => {
-      const cart = { ...st.cart };
-      const qty = (cart[key] ? cart[key].qty : 0) + by;
-      if (qty > 0) cart[key] = { ...item, qty }; else delete cart[key];
-      return { cart };
-    });
-    const addItem = (title, price) => () => change(title, { title, price }, 1);
-    const lines = Object.entries(this.state.cart).map(([key, l]) => ({
-      title: l.title, qty: l.qty, sum: l.qty * l.price,
-      inc: () => change(key, l, 1), dec: () => change(key, l, -1)
-    }));
-    const count = lines.reduce((n, l) => n + l.qty, 0);
-    const total = lines.reduce((n, l) => n + l.sum, 0);
-    const { dName, dPhone, dAddr, dNote } = this.state;
-    const ready = count > 0 && !!(dName.trim() && dPhone.trim() && dAddr.trim());
-    const message = ['طلب ديليفري - عشماوي كريب', ...lines.map((l) => l.qty + ' × ' + l.title + ' = ' + l.sum + ' جنيه'), 'الإجمالي (بدون التوصيل): ' + total + ' جنيه', 'سعر التوصيل: حسب المنطقة', 'الاسم: ' + dName, 'الموبايل: ' + dPhone, 'العنوان: ' + dAddr, dNote ? 'ملاحظات: ' + dNote : ''].filter(Boolean).join('\n');
-    return {
-      tabs: cats.map((c, i) => ({
-        label: c.label,
-        pick: () => this.setState({ cat: i }),
-        style: i === cur
-          ? 'background:#961A33;color:#F4EEE2;border:2px solid #961A33;padding:10px 20px;border-radius:999px;font-size:17px;font-weight:600;cursor:pointer;min-height:44px'
-          : 'background:#FFFFFF;color:#2B1418;border:2px solid #C9BFA6;padding:10px 20px;border-radius:999px;font-size:17px;font-weight:600;cursor:pointer;min-height:44px'
-      })),
-      items: cats[cur].items.map((x) => ({ ...x, priceText: x.price + ' جنيه', hasSizes: !!x.sizes, noSizes: !x.sizes,
-        add: addItem(x.name, x.price),
-        sizes: (x.sizes || []).map((z) => ({ ...z, label: 'أضف ' + x.name + ' حجم ' + z.k, add: addItem(x.name + ' (' + z.k + ')', z.v) })) })),
-      lines, count, total, ready, notReady: !ready, empty: count === 0, hasCart: count > 0,
-      waLink: 'https://wa.me/201002767992?text=' + encodeURIComponent(message),
-      dName, dPhone, dAddr, dNote,
-      setName: (e) => this.setState({ dName: e.target.value }),
-      setPhone: (e) => this.setState({ dPhone: e.target.value }),
-      setAddr: (e) => this.setState({ dAddr: e.target.value }),
-      setNote: (e) => this.setState({ dNote: e.target.value }),
-      sent: this.state.sent,
-      notSent: !this.state.sent,
-      dateText: this.state.dateText || 'اختار التاريخ',
-      openCal: (e) => { try { e.target.showPicker(); } catch (err) {} },
-      noTyping: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); try { e.target.showPicker(); } catch (err) {} } else if (e.key !== 'Tab') e.preventDefault(); },
-      pickDate: (e) => { const v = e.target.value; if (v) { const [y, m, d] = v.split('-'); this.setState({ dateText: d + '/' + m + '/' + y }); } },
-      send: () => this.setState({ sent: true })
-    };
-  }
-}
-
-const app = new Component({});
-app.values = app.renderVals();
-
-function lookup(scope, path) {
-  return path.trim().split('.').reduce((o, k) => (o == null ? o : o[k]), Object.assign({}, app.values, scope));
-}
-function fill(text, scope) {
-  return text.replace(/\{\{(.*?)\}\}/g, (m, p) => { const v = lookup(scope, p); return v == null ? '' : v; });
-}
-function build(node, parent, scope, updaters) {
-  if (node.nodeType === 3) {
-    const t = document.createTextNode(node.textContent);
-    parent.appendChild(t);
-    if (node.textContent.includes('{{')) {
-      const u = () => { t.textContent = fill(node.textContent, scope); };
-      updaters.push(u); u();
-    }
-    return;
-  }
-  if (node.nodeType !== 1) return;
-  const tag = node.localName;
-  if (tag === 'sc-if' || tag === 'sc-for') {
-    const box = document.createElement('div');
-    box.style.display = 'contents';
-    parent.appendChild(box);
-    let u;
-    if (tag === 'sc-if') {
-      node.childNodes.forEach((c) => build(c, box, scope, updaters));
-      u = () => { box.style.display = lookup(scope, node.getAttribute('value').slice(2, -2)) ? 'contents' : 'none'; };
-    } else {
-      u = () => {
-        box.textContent = '';
-        const list = lookup(scope, node.getAttribute('list').slice(2, -2)) || [];
-        list.forEach((item) => {
-          const inner = Object.assign({}, scope, { [node.getAttribute('as')]: item });
-          node.childNodes.forEach((c) => build(c, box, inner, []));
-        });
-      };
-    }
-    updaters.push(u); u();
-    return;
-  }
-  const el = node.cloneNode(false);
-  Array.from(node.attributes).forEach((a) => {
-    if (!a.value.includes('{{')) return;
-    const path = a.value.slice(2, -2);
-    if (a.name.startsWith('on')) {
-      el.removeAttribute(a.name);
-      let type = a.name.slice(2);
-      if (type === 'change') type = el.type === 'date' ? 'change' : 'input';
-      el.addEventListener(type, (e) => lookup(scope, path)(e));
-    } else {
-      const u = () => {
-        const v = fill(a.value, scope);
-        if (a.name === 'value') { if (el.value !== v) el.value = v; }
-        else el.setAttribute(a.name, v);
-      };
-      updaters.push(u); u();
-    }
-  });
-  parent.appendChild(el);
-  node.childNodes.forEach((c) => build(c, el, scope, updaters));
-}
-
-const root = document.getElementById('app');
-document.getElementById('page').content.childNodes.forEach((c) => build(c, root, {}, app.updaters));
-</script>
+<script src="script.js"></script>
 </body>
 </html>
