@@ -1,7 +1,6 @@
 body{margin:0;font-family:'Cairo',system-ui,sans-serif}
 a{color:#B3203F}a:hover{color:#7D1228}
 button{font-family:inherit}
-input.cal::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
 html{scroll-behavior:smooth}
 *{box-sizing:content-box}
 
@@ -11,7 +10,6 @@ html{scroll-behavior:smooth}
 .page-4.page-4{font-family:'Reem Kufi','Cairo',sans-serif;font-size:30px;color:#F2B84B}
 .page-5.page-5{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
 .page-6.page-6{color:#F4EEE2;text-decoration:none;padding:12px 4px}
-.page-7.page-7{background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:600;padding:12px 24px;border-radius:8px;min-height:20px}
 .page-8.page-8{max-width:1200px;margin:0 auto;padding:72px 32px 88px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
 .page-9.page-9{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px}
 .page-10.page-10{color:#FFD9B0;font-weight:600;font-size:18px}
@@ -19,7 +17,6 @@ html{scroll-behavior:smooth}
 .page-12.page-12{margin:0;font-size:20px;line-height:1.8;color:#F2D9DD;max-width:520px}
 .page-13.page-13{display:flex;flex-wrap:wrap;gap:16px}
 .page-14.page-14{background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:8px;font-size:18px}
-.page-15.page-15{border:2px solid #F4EEE2;color:#F4EEE2;text-decoration:none;font-weight:600;padding:12px 28px;border-radius:8px;font-size:18px}
 .page-16.page-16{flex:1 1 360px;min-width:0;display:flex;justify-content:center}
 .page-17.page-17{width:100%;max-width:440px;aspect-ratio:1/1;object-fit:cover;border-radius:20px;display:block}
 .menu-1.menu-1{background:#F7EEDC;position:relative}
@@ -68,18 +65,6 @@ html{scroll-behavior:smooth}
 .visit-2.visit-2{position:relative;max-width:1200px;margin:0 auto;padding:80px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
 .visit-3.visit-3{font-weight:800;font-size:22px}
 .visit-4.visit-4{color:#33403A;line-height:1.9}
-.book-1.book-1{max-width:760px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:24px}
-.book-2.book-2{margin:0;color:#F2D9DD;font-size:17px}
-.book-3.book-3{background:#7D1228;border-radius:12px;padding:28px;font-size:20px;color:#F2B84B;font-weight:600}
-.book-4.book-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.book-5.book-5{padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;min-height:20px}
-.book-6.book-6{padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px}
-.book-7.book-7{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;min-height:28px;border-radius:8px;border:1px solid #D9A0AB;background:#FFFFFF;color:#2B1418;font-size:16px}
-.book-8.book-8{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0}
-.book-9.book-9{display:flex;gap:8px}
-.book-10.book-10{padding:14px 10px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418;flex:1;min-width:0}
-.book-11.book-11{padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418}
-.book-12.book-12{background:#F2B84B;color:#2B1418;border:0;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px;cursor:pointer;align-self:flex-start}
 .bar-1.bar-1{position:sticky;bottom:0;z-index:5;height:0;display:flex;justify-content:center;align-items:flex-end}
 .bar-2.bar-2{background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:800;font-size:18px;padding:14px 28px;border-radius:999px;box-shadow:0 6px 20px rgba(43,20,24,0.3);margin-bottom:12px}
 .foot-1.foot-1{background:#6E0F23;color:#F0C9D0}
