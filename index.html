@@ -21,7 +21,6 @@
 <a href="#menu" class="page-6">القائمة</a>
 <a href="#delivery" class="page-6">الديليفري ({{ count }})</a>
 <a href="#visit" class="page-6">المواعيد والعنوان</a>
-<a href="#book" class="page-7">احجز طاولة</a>
 </div>
 </div>
 </div>
@@ -34,7 +33,6 @@
 <p class="page-12">كريبات الفراخ والكريسبي والفرايد تشكين، محشية موتزريلا وخضار وصوصات، ووجبات عشماوي للمشاركة.</p>
 <div class="page-13">
 <a href="#menu" class="page-14">شوف القائمة</a>
-<a href="#book" class="page-15">احجز طاولة</a>
 </div>
 </div>
 <div class="page-16"><img src="logo.png.jpeg" alt="لوجو عشماوي كريب: اسم كبير وطعم تقيل" class="page-17"></div>
@@ -150,26 +148,6 @@
 <div class="visit-3">اتصل بنا</div>
 <div class="visit-4">للطلبات:<br><span dir="ltr">01105102423</span><br><span dir="ltr">01151199128</span></div>
 </div>
-</div>
-</div>
-
-<div id="book" class="page-2">
-<div class="book-1">
-<h2 class="menu-5">احجز طاولتك</h2>
-<p class="book-2">املا البيانات وهنتواصل معاك للتأكيد.</p>
-<sc-if value="{{ sent }}">
-<div class="book-3">وصلنا طلبك. هنكلمك قريب للتأكيد. (نموذج تجريبي، لا يرسل بيانات فعلية)</div>
-</sc-if>
-<sc-if value="{{ notSent }}">
-<div class="book-4">
-<div class="delivery-17"><label for="nm" class="delivery-7">الاسم</label><input id="nm" type="text" class="book-5"></div>
-<div class="delivery-17"><label for="ph" class="delivery-7">رقم الموبايل</label><input id="ph" type="tel" class="book-6"></div>
-<div class="delivery-17"><label for="dt" class="delivery-7">التاريخ</label><div class="book-7"><span>{{ dateText }}</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1418" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><input id="dt" type="date" class="cal book-8" onClick="{{ openCal }}" onKeyDown="{{ noTyping }}" onChange="{{ pickDate }}"></div></div>
-<div class="delivery-17"><label for="tm" class="delivery-7">الوقت</label><div class="book-9"><select id="tm" aria-label="الساعة" class="book-10"><option value="">الساعة</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option></select><select aria-label="الدقائق" class="book-10"><option value="">الدقيقة</option><option value="00">00</option><option value="05">05</option><option value="10">10</option><option value="15">15</option><option value="20">20</option><option value="25">25</option><option value="30">30</option><option value="35">35</option><option value="40">40</option><option value="45">45</option><option value="50">50</option><option value="55">55</option></select><select aria-label="صباحًا أو مساءً" class="book-10"><option value="pm">م</option><option value="am">ص</option></select></div></div>
-<div class="delivery-17"><label for="gs" class="delivery-7">عدد الأفراد</label><select id="gs" class="book-11"><option value="">اختار العدد</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option></select></div>
-</div>
-<button onClick="{{ send }}" class="book-12">أرسل الطلب</button>
-</sc-if>
 </div>
 </div>
 
